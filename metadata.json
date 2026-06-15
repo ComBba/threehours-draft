@@ -1,0 +1,6 @@
+{
+  "name": "3hours.kr",
+  "description": "실시간 초단기 일자리 즉시 매칭 네트워크 (1~3시간 단위 알바)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
